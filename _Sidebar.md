@@ -1,0 +1,3 @@
+- [Wiki 首页](https://github.com/sensei2168/software-engineering-project/wiki)
+- [比赛房间流程草图](https://github.com/sensei2168/software-engineering-project/wiki/比赛房间流程草图)
+- [项目仓库](https://github.com/sensei2168/software-engineering-project)
